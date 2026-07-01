@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>המתכונים של אמא</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="site-header"></div>
+
+    <div class="recipe-count">
+        כרגע יש פה <strong id="recipe-count-number">...</strong> מתכונים — וזה רק ההתחלה
+    </div>
+
+    <!-- סינון לפי קטגוריה -->
+    <div class="category-bar">
+        <button class="category-bar__btn active" data-category="הכל">הכל</button>
+        <button class="category-bar__btn" data-category="מרקים">🥣 מרקים</button>
+        <button class="category-bar__btn" data-category="מנות עיקריות">🍽 מנות עיקריות</button>
+        <button class="category-bar__btn" data-category="סלטים">🥗 סלטים</button>
+        <button class="category-bar__btn" data-category="קינוחים">🍰 קינוחים</button>
+        <button class="category-bar__btn" data-category="לחמים ומאפים">🍞 לחמים ומאפים</button>
+    </div>
+
+    <!-- גריד מתכונים — נבנה אוטומטית מ-Google Sheets -->
+    <main class="main-content">
+        <div id="recipe-grid" class="recipe-grid"></div>
+
+        <div id="empty-state" class="empty-state" style="display: none;">
+            <span class="empty-state__emoji">🍽</span>
+            <p class="empty-state__text">אין עדיין מתכונים בקטגוריה הזו</p>
+        </div>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="js/main.js"></script>
+</body>
+</html>
